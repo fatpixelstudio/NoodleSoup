@@ -58,13 +58,14 @@ jobs:
             design/
             bin/**
             bin/
+            webpack/**
+            webpack/
             README.md
             LICENSE
             .editorconfig
             .eslintrc
             .browserslistrc
             .gitattributes
-            package.json
             yarn.lock
             postcss.config.js
             svgo.config.js

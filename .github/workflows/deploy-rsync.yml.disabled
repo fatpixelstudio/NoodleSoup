@@ -60,13 +60,13 @@ jobs:
             --exclude=src/
             --exclude=design/
             --exclude=bin/
+            --exclude=webpack/
             --exclude=README.md
             --exclude=LICENSE
             --exclude=.editorconfig
             --exclude=.eslintrc
             --exclude=.browserslistrc
             --exclude=.gitattributes
-            --exclude=package.json
             --exclude=yarn.lock
             --exclude=postcss.config.js
             --exclude=svgo.config.js
