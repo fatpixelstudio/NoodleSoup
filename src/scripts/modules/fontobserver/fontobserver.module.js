@@ -31,7 +31,6 @@ var FontObserverHandler = (function () {
 		]).then(function () {
 			document.documentElement.className += ' fonts-loaded';
 			// document.documentElement.classList.add('fonts-loaded');
-			enhance.cookie('fonts_loaded', 'true', 7);
 			// console.log('Kawak fonts have loaded.');
 		}).catch(function () {
 			// document.documentElement.classList.add('fonts-failed');
@@ -53,7 +52,6 @@ var FontObserverHandler = (function () {
 		// ]).then(function () {
 		// 	document.documentElement.className += ' fonts-loaded';
 		// 	// document.documentElement.classList.add('fonts-loaded');
-		// 	enhance.cookie('fonts_loaded', 'true', 7);
 		// 	// console.info('Kawak fonts have loaded.');
 		// }).catch(function () {
 		// 	// document.documentElement.classList.add('fonts-failed');
